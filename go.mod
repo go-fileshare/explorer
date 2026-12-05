@@ -3,10 +3,10 @@ module github.com/go-fileshare/explorer
 go 1.27.4
 
 require (
-	github.com/go-authn/oidc v0.8.1
-	github.com/go-authn/rp v0.6.0
+	github.com/go-authn/oidc v0.10.0
+	github.com/go-authn/rp v0.6.1
 	github.com/go-fileshare/portal v0.4.0
-	github.com/go-filesystems/osfs v0.4.0
+	github.com/go-filesystems/osfs v0.5.0
 	github.com/go-filesystems/webdav v0.9.0
 	github.com/go-widgets/mvvm v0.15.0
 	github.com/go-widgets/mvvmtk v0.16.0

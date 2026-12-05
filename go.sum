@@ -17,10 +17,10 @@ github.com/go-appdirs/outdir v0.3.0 h1:oqVLh83JrPdfh+FEUYmDwevp3oV1xC1qV2LxTmZn5
 github.com/go-appdirs/outdir v0.3.0/go.mod h1:NXh7y7uVjrhGjUmoWb+JuQITVCs7Bj+PrRn/aNCBkb4=
 github.com/go-authn/harden v0.1.0 h1:8ocSIjHGzMhSaWh2g2QCZroo9eC7i+1gyWmBgaDvCpw=
 github.com/go-authn/harden v0.1.0/go.mod h1:whEYokEtB2OBsHeKVjZv9Za73BqiQSvpFhgO4QIn7XQ=
-github.com/go-authn/oidc v0.8.1 h1:tpR8nY7H0uz1KqzYb+SGcjIM0jrlwOyyCaom+HqnaZ8=
-github.com/go-authn/oidc v0.8.1/go.mod h1:lR8wiAEESTHqmZwuK60T73WAhxIHbToZDes9k3iQqSM=
-github.com/go-authn/rp v0.6.0 h1:UDa9vylnbTvE4xdIc8HEiQA6XQhqLYGgSiOfC7Psn7U=
-github.com/go-authn/rp v0.6.0/go.mod h1:JpNexRtDrd7vJKeA/GZNNi5hNEfACdNWYQcDzqy/AOY=
+github.com/go-authn/oidc v0.10.0 h1:zpzvLGIQ56CFj4T1F5UjYi1x62/beJBi2mxmsjWr8qY=
+github.com/go-authn/oidc v0.10.0/go.mod h1:lR8wiAEESTHqmZwuK60T73WAhxIHbToZDes9k3iQqSM=
+github.com/go-authn/rp v0.6.1 h1:HTKzM0wkouba/UHauNAaYuD+E+xwOQAYY129YwBMLHM=
+github.com/go-authn/rp v0.6.1/go.mod h1:ikTqLXVvcLLOPGKdG8kPO2Nwjds3zQtWPN19TLrCrzo=
 github.com/go-crdt/crdt v0.59.0 h1:2gp9+qVo6zN4Y5A6fUKkHufZjJGUJQZ2R4xecDrO0xQ=
 github.com/go-crdt/crdt v0.59.0/go.mod h1:kHlReXEoryOyNeoSZv7GizHHuSZ+DmVi2AuGIRb0jNc=
 github.com/go-fileshare/portal v0.4.0 h1:bLIBsaWnkctnbQ0mdgOlrnNeVeZ7sIfzMxi/w3U6iD8=
@@ -29,8 +29,8 @@ github.com/go-filesystems/hostcopy v0.1.0 h1:eNOy7iGrEe7dGZQ+UhnXJraZsnT+Ht3pP3O
 github.com/go-filesystems/hostcopy v0.1.0/go.mod h1:5HPox1vd9HgHm4tzbem2w3a/QxmM0gyxhFQmKBKMrKI=
 github.com/go-filesystems/interface v0.6.0 h1:+7nA5FHgs/B03rZ9p81bkm0+6ew9fEntTFK8L5Uu6pk=
 github.com/go-filesystems/interface v0.6.0/go.mod h1:u9v8mvapNV8djzObwCECdyd2g6JBU6HNTR4EAqxOn6U=
-github.com/go-filesystems/osfs v0.4.0 h1:w6K/TWMXBzamaFzBUz4d8P7O5VKvQrztqu3fNPrt3XY=
-github.com/go-filesystems/osfs v0.4.0/go.mod h1:nulc6kQo1yWV47idl5QhOIUD8zclVtNYaWAyk1FpZnY=
+github.com/go-filesystems/osfs v0.5.0 h1:S03e2KAWRzmfOfXWkWL42HZF3OWCpczNIYu0U15fsqQ=
+github.com/go-filesystems/osfs v0.5.0/go.mod h1:oWxuEP/IU+ZaAv2E8WCvDubcIpkhUU3vY+w/s7XfI88=
 github.com/go-filesystems/webdav v0.9.0 h1:y6UX+KF1zrMWWY3biRGEOCDKk3ah74P7FYf8ekVCS3A=
 github.com/go-filesystems/webdav v0.9.0/go.mod h1:whZx2NYGDhDxjuR3QRC/JIiwcPO3eesHIrWU84+MxRA=
 github.com/go-freedesktop/x11 v0.3.0 h1:DAZN7uAt8eQOyav90VduelaEJyTdWlAZjOTZOKvumxM=
